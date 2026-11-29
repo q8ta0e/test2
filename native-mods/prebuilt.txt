@@ -1,4 +1,3 @@
-# The existing wrench build.
-wrench
-# All Android bundled mods, exposed in Horizon Extras and built together for the release.
-worldmap freecam_plus connected_textures armorhud jade basic_hud visuality_horizon punchy freelook cinematic_interactions firstpersonmodel eatinganimation veinminer appleskin rightharvest customhud carryblock
+# The native mod builds made for every release (native-mods.yml): one set a line, mod ids from
+# this folder separated by spaces. The game offers these at once; other sets are asked for.
+appleskin armorhud basic_hud connected_textures customhud freecam_plus freelook jade visuality_horizon wrench 
